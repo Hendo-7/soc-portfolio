@@ -28,3 +28,9 @@ Keep only the fields needed for the case: timestamp, authentication outcome, acc
 A lone authentication failure does not prove compromise. A successful authentication shows the server accepted credentials, but not who used them or what they did next. Look for corroboration: repeated failures followed by an unexpected success, a privileged account connecting from an unfamiliar source, or unusual activity after sign-in. Verify the expected account and connection context before escalating.
 
 **Final deliverable:** A short incident note with the timeline, a disposition, the evidence behind it, and one limitation or next check.
+
+
+## Related work
+
+- [SOC Analysis Labs](https://github.com/Hendo-7/soc-analysis-labs): reproducible synthetic investigation exercises and Linux lab setup.
+- [CySA+ practical coursework](https://github.com/Hendo-7/soc-analysis-labs/blob/main/cysa-coursework.md): network and phishing analysis, Windows hardening, vulnerability management, and risk assessment.
