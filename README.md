@@ -33,4 +33,4 @@ A lone authentication failure does not prove compromise. A successful authentica
 ## Related work
 
 - [SOC Analysis Labs](https://github.com/Hendo-7/soc-analysis-labs): reproducible synthetic investigation exercises and Linux lab setup.
-- [CySA+ practical coursework](https://github.com/Hendo-7/soc-analysis-labs/blob/main/cysa-coursework.md): network and phishing analysis, Windows hardening, vulnerability management, and risk assessment.
+- [CySA+ practical coursework](https://github.com/Hendo-7/soc-analysis-labs/blob/main/cysa-coursework.md): network and phishing analysis, Windows hardening, vulnerability management, risk assessment, incident response, digital forensics, reporting and SOC metrics (Chapters 1–12).
